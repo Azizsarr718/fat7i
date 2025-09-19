@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Haydar Action Simulator</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; }
+        #result { margin-top: 20px; font-size: 1.2em; }
+        button { padding: 10px 20px; font-size: 1em; }
+    </style>
+</head>
+<body>
+    <h1>Haydar Action Simulator</h1>
+    <button id="haydar-btn">Run Haydar Action</button>
+    <div id="result"></div>
+
+    <script>
+        function haydarAction() {
+            const r = Math.floor(Math.random() * 1001);
+            let result = "";
+            if (r >= 1 && r <= 700) {
+                result = "haydar uses his vape to attack the enemy";
+            } else if (r >= 701 && r <= 900) {
+                result = "haydar gadada flees because he is scared";
+            } else if (r >= 901 && r <= 999) {
+                result = "haydar drops his vape on the ground and use his ring to enhance his attack and defeat the enemy";
+            } else if (r === 1000) {
+                result = "haydar loses hope and start to suck on his vape until he dies";
+            } else {
+                result = "No action";
+            }
+            document.getElementById("result").textContent = result;
+        }
+
+        document.getElementById("haydar-btn").addEventListener("click", haydarAction);
+    </script>
+</body>
+</html>
